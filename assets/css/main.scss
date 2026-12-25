@@ -3,11 +3,17 @@
 
 @import "no-style-please";
 
-// smaller text, tighter spacing
+// black theme, written directly (no auto switch); smaller text, tighter spacing
 body {
   font-size: 14px;
   line-height: 1.35;
+  background: #222;
+  color: #e8e8e8;
+  color-scheme: dark;
 }
+
+a { color: #9ecbff; }
+a:visited { color: #c3a6ff; }
 
 .w {
   padding: 2rem 1.25rem;
@@ -28,16 +34,20 @@ ul, ol { margin: 0.4rem 0; padding-left: 1.4rem; }
 
 hr { margin: 1.2rem 0; }
 
-blockquote { padding: 0.6rem 0.8rem; margin: 0.6rem 0; }
+blockquote { padding: 0.6rem 0.8rem; margin: 0.6rem 0; border-color: #888; }
 
-div.highlighter-rouge code { padding: 0.6rem; }
+code { background: #333; color: #e8e8e8; }
+
+div.highlighter-rouge code { padding: 0.6rem; background: #111; }
+
+table, th, td { border-color: #666; }
 
 pre { margin: 0.6rem 0; }
 
 .home-post {
   margin: 1.1rem 0;
   padding-bottom: 0.9rem;
-  border-bottom: thin solid #ccc;
+  border-bottom: thin solid #444;
 }
 
 .home-post h2 { margin: 0.15rem 0 0.35rem; }
@@ -53,7 +63,7 @@ pre { margin: 0.6rem 0; }
   box-sizing: border-box;
   font: inherit;
   padding: 0.45rem 0.6rem;
-  color: black;
-  background: white;
-  border: thin solid black;
+  color: #e8e8e8;
+  background: #111;
+  border: thin solid #666;
 }
