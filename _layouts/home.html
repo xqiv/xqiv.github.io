@@ -23,7 +23,7 @@ layout: default
 {%- endfor -%}
 
 {%- assign recent_posts = site.posts | where_exp: "post", "post.pinned != true" -%}
-{%- for post in recent_posts limit: 10 -%}
+{%- for post in recent_posts limit: 50 -%}
 <article class="home-post">
   <p class="home-post-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: site.theme_config.date_format }}</time></p>
   <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
