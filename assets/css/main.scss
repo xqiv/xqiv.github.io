@@ -33,3 +33,17 @@ blockquote { padding: 0.6rem 0.8rem; margin: 0.6rem 0; }
 div.highlighter-rouge code { padding: 0.6rem; }
 
 pre { margin: 0.6rem 0; }
+
+.home-post {
+  margin: 1.1rem 0;
+  padding-bottom: 0.9rem;
+  border-bottom: thin solid #ccc;
+}
+
+.home-post h2 { margin: 0.15rem 0 0.35rem; }
+
+.home-post-date {
+  margin: 0;
+  font-size: 0.85em;
+  opacity: 0.65;
+}
