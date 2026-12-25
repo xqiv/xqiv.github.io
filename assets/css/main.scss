@@ -1,0 +1,35 @@
+---
+---
+
+@import "no-style-please";
+
+// smaller text, tighter spacing
+body {
+  font-size: 14px;
+  line-height: 1.35;
+}
+
+.w {
+  padding: 2rem 1.25rem;
+}
+
+h1 { font-size: 1.6em; }
+h2 { font-size: 1.3em; }
+h3 { font-size: 1.15em; }
+h4, h5, h6 { font-size: 1em; }
+
+h2, h3, h4, h5, h6 { margin-top: 1.4rem; }
+
+p { margin: 0.55rem 0; }
+
+li { margin: 0.15rem 0; }
+
+ul, ol { margin: 0.4rem 0; padding-left: 1.4rem; }
+
+hr { margin: 1.2rem 0; }
+
+blockquote { padding: 0.6rem 0.8rem; margin: 0.6rem 0; }
+
+div.highlighter-rouge code { padding: 0.6rem; }
+
+pre { margin: 0.6rem 0; }
