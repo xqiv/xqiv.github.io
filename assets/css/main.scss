@@ -13,8 +13,9 @@ body {
   color-scheme: dark;
 }
 
-a { color: #9ecbff; }
-a:visited { color: #c3a6ff; }
+a { color: #7cc4ff; text-decoration: none; }
+a:visited { color: #c0a8e8; }
+a:hover { color: #a8d8ff; }
 
 .w {
   max-width: none;
