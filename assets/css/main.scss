@@ -17,7 +17,13 @@ a { color: #9ecbff; }
 a:visited { color: #c3a6ff; }
 
 .w {
-  padding: 2rem 1.25rem;
+  max-width: none;
+  margin: 0;
+  padding: 1.5rem 2rem;
+}
+
+@media (max-width: 700px) {
+  .w { padding: 1rem; }
 }
 
 h1 { font-size: 1.6em; }
