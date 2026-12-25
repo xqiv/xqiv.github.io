@@ -4,10 +4,11 @@
 @import "no-style-please";
 
 // black theme, written directly (no auto switch); smaller text, tighter spacing
+html, body { background: #222; }
+
 body {
   font-size: 14px;
   line-height: 1.35;
-  background: #222;
   color: #e8e8e8;
   color-scheme: dark;
 }
