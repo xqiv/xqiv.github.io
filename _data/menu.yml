@@ -1,0 +1,10 @@
+entries:
+  - title: 文章
+    post_list:
+      limit: 10
+      show_more: true
+      show_more_text: 全部文章…
+      show_more_url: archive.html
+
+  - title: rss
+    url: feed.xml
