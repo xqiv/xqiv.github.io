@@ -1,4 +1,4 @@
-title: 角角末末
+title: 意是心上之音，听不到你的声音
 author: parec
 url: https://blog.girl13.com
 baseurl: ""
@@ -13,7 +13,7 @@ theme_config:
   appearance: "light" # dark colors are written directly in assets/css/main.scss, no auto switch
   back_home_text: ".."
   date_format: "%Y-%m-%d"
-  show_description: true
+  show_description: false
   lowercase_titles: false
 
 sass:
