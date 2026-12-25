@@ -12,7 +12,18 @@ layout: default
 
 {{ content }}
 
-{%- for post in site.posts limit: 10 -%}
+{%- assign pinned_posts = site.posts | where: "pinned", true -%}
+{%- for post in pinned_posts -%}
+<article class="home-post">
+  <p class="home-post-date">置顶 · <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: site.theme_config.date_format }}</time></p>
+  <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>
+  <p>{{ post.content | strip_html | normalize_whitespace | truncate: 220 }}</p>
+  <p><a href="{{ post.url | relative_url }}">继续阅读 →</a></p>
+</article>
+{%- endfor -%}
+
+{%- assign recent_posts = site.posts | where_exp: "post", "post.pinned != true" -%}
+{%- for post in recent_posts limit: 10 -%}
 <article class="home-post">
   <p class="home-post-date"><time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: site.theme_config.date_format }}</time></p>
   <h2><a href="{{ post.url | relative_url }}">{{ post.title }}</a></h2>

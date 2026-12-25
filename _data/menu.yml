@@ -1,4 +1,7 @@
 entries:
+  - title: 搜索
+    url: search.html
+
   - title: 全部文章
     url: archive.html
 
