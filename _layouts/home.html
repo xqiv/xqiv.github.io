@@ -1,11 +1,12 @@
 ---
 layout: default
 ---
+<div class="topbar">
 <header>
   <p>{{ site.description }}</p>
 </header>
-
 {%- include menu_item.html collection=site.data.menu.entries -%}
+</div>
 
 {{ content }}
 
